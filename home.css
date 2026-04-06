@@ -1,0 +1,145 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+
+    --cor0:#D5C6BB;
+    --cor1:#8F5F39;
+    --cor2:#BF5B04;
+    --cor3:#D97904;
+    --cor4:#22AD85;
+    --cor5:#038C65;
+    --cor6:#02573f;
+
+    --fonte-principal: Arial, Helvetica, sans-serif;
+    --fonte-destaque: "Bebas Neue", sans-serif;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor0);
+}
+
+header {
+    background-color: var(--cor3);
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    font-family: var(--fonte-destaque);
+    font-size: 2.5em;
+    font-weight: normal;
+    padding: 20px;
+}
+
+nav {
+    background: var(--cor2);
+    padding: 20px 10px;
+}
+
+ nav a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0px 40px;
+ }
+
+ nav a:hover {
+    text-decoration: underline;
+    color: var(--cor0) ;
+    background-color: var(--cor5);
+    padding: 12px 40px;
+    border-radius: 8px;
+ }
+
+ main {
+    background-color: white;
+    max-width: 1000px;
+    min-width: 600px;
+    margin: auto;
+    margin-bottom: 50px;
+    text-align: center;
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.356);
+ }
+
+ main h2 {
+    font-family: var(--fonte-destaque);
+    font-weight: normal;
+    font-size: 2em;
+    color: var(--cor6);
+    margin: 10px 0px;
+ }
+
+ main p {
+    margin: 12px 0px;
+ }
+
+ section {
+  padding: 30px;
+ }
+
+ section img {
+   border-radius: 5px;
+   margin: 10px;
+   box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.527);
+   width:300px;
+   height: 200px;
+   
+ }
+
+ figcaption {
+   font-weight: bold;
+   color: var(--cor6);
+ }
+
+  article ul {
+    list-style-position: inside;
+    list-style-type: square ;
+    text-align: justify;
+    display: inline-block;
+    padding: 10px;
+ }
+
+ article ol {
+   list-style-position: inside;
+    text-align: justify;
+    display: inline-block;
+    padding: 10px;
+ }
+
+details {
+   background-color: #f5b15d;
+   border-radius: 10px;
+   margin-bottom: 30px;
+   margin-top: 20px;
+}
+
+details > summary {
+   background-color: white;
+}
+
+ details > p {
+   text-align: center;
+   padding-left: 100px;
+   padding-right: 100px;
+   color: black;
+   padding: 10px 60px 10px 60px;
+   margin-bottom: 30px;
+ }
+
+ footer {
+    background-color: #BF5B04;
+    text-align: center;
+    padding: 12px;
+    color: white;
+    font-size: 1em;
+ }
+ 
